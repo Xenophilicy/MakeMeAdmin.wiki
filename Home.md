@@ -6,7 +6,7 @@
 
 ## MakeMeAdmin Details
 * **API:** 3.5.0+
-* **Version:** 1.2.2
+* **Version:** 1.5.0
 * **Basic Description:** Easily switch ranks with a simple command and a click of the mouse!
 * _Easy to edit config file_
 * _Simple code for editing and debugging_
